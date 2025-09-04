@@ -1,0 +1,7 @@
+id,name_full,name_short,name_system,doi_abbreviation,doi_model,numeric_value,count
+65,Journal of Personalized Medicine,JPM,jpm,jpm,,,
+172,Medicines,Medicines,medicines,medicines,,,
+103,Challenges,Challenges,challenges,challe,,,
+65,Journal of Personalized Medicine,JPM,jpm,jpm,"10.3390/jpm*,DOI?10.3390/jpm*",0,cannot unpack non-iterable NoneType object
+172,Medicines,Medicines,medicines,medicines,"10.3390/medicines*,DOI?10.3390/medicines*",0,cannot unpack non-iterable NoneType object
+103,Challenges,Challenges,challenges,challe,"10.3390/challe*,DOI?10.3390/challe*",0,cannot unpack non-iterable NoneType object
